@@ -1,0 +1,25 @@
+# Copie este arquivo para config.sh (na mesma pasta) e ajuste para a sua cidade.
+# Coordenadas: pesquise a cidade em https://open-meteo.com/en/docs (campo "Search")
+# ou no Google Maps (clique com o botao direito no mapa).
+
+LAT=-23.5505
+LON=-46.6333
+CIDADE="São Paulo"
+
+# Fuso horario
+#   Brasilia (SP, RJ, MG, Sul, maior parte do Nordeste): '<-03>3' e "America/Sao_Paulo"
+#   Manaus / Cuiaba / Porto Velho:                       '<-04>4' e "America/Manaus"
+#   Acre:                                                '<-05>5' e "America/Rio_Branco"
+FUSO_POSIX='<-03>3'
+FUSO_API="America/Sao_Paulo"
+
+# Cotacoes (1 = mostra, 0 = esconde)
+MOSTRAR_DOLAR=1
+MOSTRAR_BTC=1
+
+# Intervalos (segundos)
+WEATHER_EVERY=1800
+COTACAO_EVERY=600
+
+# Animacao do icone (1 = ligada, 0 = icone parado, gasta menos bateria)
+ANIMAR=1

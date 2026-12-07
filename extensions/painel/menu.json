@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "name": "Painel Relogio",
+      "priority": 0,
+      "items": [
+        { "name": "Ligar painel", "priority": 1, "action": "/bin/sh", "params": "/mnt/us/extensions/painel/bin/start.sh", "exitmenu": true },
+        { "name": "Desligar painel", "priority": 2, "action": "/bin/sh", "params": "/mnt/us/extensions/painel/bin/stop.sh", "exitmenu": true },
+        { "name": "Ativar inicio automatico", "priority": 3, "action": "/bin/sh", "params": "/mnt/us/extensions/painel/bin/autostart_on.sh", "exitmenu": false },
+        { "name": "Desativar inicio automatico", "priority": 4, "action": "/bin/sh", "params": "/mnt/us/extensions/painel/bin/autostart_off.sh", "exitmenu": false }
+      ]
+    }
+  ]
+}
